@@ -1,0 +1,176 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.24.2.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: dd csz, d, LIC=ATTQ1-CKI2Q-PCJJ8-3DUIY-NH0E6-ZY8QC
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.24.1
+Toolchain Path:  D:\keil\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.24.1
+Dialog DLL:      DCM.DLL V1.16.0.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TCM.DLL V1.32.0.0
+ 
+<h2>Project:</h2>
+C:\Users\csz\Desktop\3\sad\车\MDK-ARM\TH.uvprojx
+Project File Date:  12/19/2024
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\keil\ARM\ARMCC\Bin'
+Rebuild target 'TH'
+assembling startup_stm32f407xx.s...
+compiling LASER.c...
+compiling LED.c...
+compiling MY_USART.c...
+compiling DUOJI.c...
+..\Core\Src\DUOJI.c(311): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		l1=l1-0.5;
+..\Core\Src\DUOJI.c: 1 warning, 0 errors
+compiling oled.c...
+compiling MOTOR.c...
+..\Core\Src\MOTOR.c(23): warning:  #940-D: missing return statement at end of non-void function "positive" 
+  }
+..\Core\Src\MOTOR.c(121): warning:  #1-D: last line of file ends without a newline
+   
+..\Core\Src\MOTOR.c: 2 warnings, 0 errors
+compiling jy901.c...
+compiling main.c...
+../Core/Inc/Raspberry Pi.h(1): warning:  #14-D: extra text after expected end of preprocessing directive
+  #ifndef __RASPBERRY PI_H
+../Core/Src/main.c: 1 warning, 0 errors
+compiling i2c.c...
+compiling dma.c...
+compiling ENCODER.c...
+..\Core\Src\ENCODER.c(113): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Real_X1=(float)((s1*0.0157075)*cos(YAW_radia_double));
+..\Core\Src\ENCODER.c(114): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Real_Y1=(float)((s1*0.0157075)*sin(YAW_radia_double));
+..\Core\Src\ENCODER.c(115): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Real_X2=(float)((s2*0.0157075)*cos(YAW_radia_double));
+..\Core\Src\ENCODER.c(116): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Real_Y2=(float)((s2*0.0157075)*sin(YAW_radia_double));
+..\Core\Src\ENCODER.c(117): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Real_X3=(float)((s3*0.0157075)*cos(YAW_radia_double));
+..\Core\Src\ENCODER.c(118): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Real_Y3=(float)((s3*0.0157075)*sin(YAW_radia_double));
+..\Core\Src\ENCODER.c(119): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Real_X4=(float)((s4*0.0157075)*cos(YAW_radia_double));
+..\Core\Src\ENCODER.c(120): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Real_Y4=(float)((s4*0.0157075)*sin(YAW_radia_double));
+..\Core\Src\ENCODER.c(144): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		READ_E1=E1*0.0157075;
+..\Core\Src\ENCODER.c(145): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		READ_E2=E2*0.0157075;
+..\Core\Src\ENCODER.c(146): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		READ_E3=E3*0.0157075;
+..\Core\Src\ENCODER.c(147): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		READ_E4=E4*0.0157075;
+..\Core\Src\ENCODER.c(152): warning:  #1-D: last line of file ends without a newline
+  	
+..\Core\Src\ENCODER.c: 13 warnings, 0 errors
+compiling gpio.c...
+compiling SPORT.c...
+..\Core\Src\SPORT.c(78): warning:  #223-D: function "RASPBERRY" declared implicitly
+  			ras = RASPBERRY();
+..\Core\Src\SPORT.c(97): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(i2 >= 6 && i2 < 19.7 && k2 == 0 && ras == 1)//k2是夹物品的三个任务
+..\Core\Src\SPORT.c(102): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(i2 >= 19.7 && k2 == 0 && ras == 1)//在大概这个地方停下来
+..\Core\Src\SPORT.c(127): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(i2 >= 5 && i2 < 34.7 && k2 == 0 && ras == 2)//k2是夹物品的三个任务
+..\Core\Src\SPORT.c(134): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(i2 >= 34.7 && k2 == 0 && ras == 2)//在大概这个地方停下来
+..\Core\Src\SPORT.c(155): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(i2 >= 5 && i2 < 49.7 && k2 == 0 && ras == 3)//k2是夹物品的三个任务
+..\Core\Src\SPORT.c(160): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(i2 >= 49.7 && k2==0&&ras==3)//在大概这个地方停下来
+..\Core\Src\SPORT.c(447): warning:  #177-D: variable "s4"  was declared but never referenced
+  		int s3,s4;	
+..\Core\Src\SPORT.c: 8 warnings, 0 errors
+compiling Grayscal_estimate.c...
+compiling stm32f4xx_hal_msp.c...
+compiling stm32f4xx_hal_gpio.c...
+compiling usart.c...
+compiling stm32f4xx_it.c...
+compiling Raspberry Pi.c...
+../Core/Inc/Raspberry Pi.h(1): warning:  #14-D: extra text after expected end of preprocessing directive
+  #ifndef __RASPBERRY PI_H
+..\Core\Src\Raspberry Pi.c: 1 warning, 0 errors
+compiling tim.c...
+compiling stm32f4xx_hal_i2c.c...
+compiling stm32f4xx_hal_i2c_ex.c...
+compiling stm32f4xx_hal_flash_ramfunc.c...
+compiling stm32f4xx_hal_flash_ex.c...
+compiling stm32f4xx_hal_flash.c...
+compiling stm32f4xx_hal_rcc_ex.c...
+compiling stm32f4xx_hal_rcc.c...
+compiling stm32f4xx_hal_dma_ex.c...
+compiling stm32f4xx_hal_dma.c...
+compiling stm32f4xx_hal_exti.c...
+compiling stm32f4xx_hal.c...
+compiling stm32f4xx_hal_cortex.c...
+compiling stm32f4xx_hal_pwr.c...
+compiling stm32f4xx_hal_pwr_ex.c...
+compiling PID.c...
+compiling stm32f4xx_hal_tim.c...
+compiling system_stm32f4xx.c...
+compiling PID_COUNTER.c...
+..\Core\Src\PID_COUNTER.c(86): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		speed_expect=Grayscal_LEFT_FNORT_expect*0.0054-5.0614;//不使用的量，用于理解
+..\Core\Src\PID_COUNTER.c(98): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Encoder_Left_FRONT_deviation=(Grayscal_LEFT_FNORT_expect*0.0054-5.0614)-Encoder_Left_FRONT;
+..\Core\Src\PID_COUNTER.c(99): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Encoder_Left_BEFORE_deviation=(Grayscal_LEFT_BELOW_expect*0.0054-5.0614)-Encoder_Left_BEFORE;
+..\Core\Src\PID_COUNTER.c(100): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Encoder_RIGHT_FRONT_deviation=(Grayscal_RIGHT_FNORT_expect*0.0054-5.0614)-Encoder_Right_FRONT;
+..\Core\Src\PID_COUNTER.c(101): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	Encoder_RIGHT_BEFORE_deviation=(Grayscal_RIGHT_BELOW_expect*0.0054-5.0614)-Encoder_Right_BEFORE;
+..\Core\Src\PID_COUNTER.c(198): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	lb_expect=MOTOR*0.0054-5.0614;
+..\Core\Src\PID_COUNTER.c(199): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	rb_expect=MOTOR*0.0054-5.0614;
+..\Core\Src\PID_COUNTER.c(200): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	lf_expect=MOTOR*0.0054-5.0614;
+..\Core\Src\PID_COUNTER.c(201): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	rf_expect=MOTOR*0.0054-5.0614;
+..\Core\Src\PID_COUNTER.c: 9 warnings, 0 errors
+compiling stm32f4xx_hal_tim_ex.c...
+compiling stm32f4xx_hal_uart.c...
+linking...
+Program Size: Code=20506 RO-data=750 RW-data=400 ZI-data=2872  
+FromELF: creating hex file...
+"TH\TH.axf" - 0 Error(s), 35 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM.CMSIS.5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.3.0.0.pack
+                Keil.STM32F4xx_DFP.3.0.0
+                STMicroelectronics STM32F4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_TH
+  D:\keil\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+Build Time Elapsed:  00:00:35
+</pre>
+</body>
+</html>

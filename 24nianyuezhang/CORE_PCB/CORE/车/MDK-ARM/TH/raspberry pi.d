@@ -1,0 +1,37 @@
+th\raspberry pi.o: ..\Core\Src\Raspberry Pi.c
+th\raspberry pi.o: ../Core/Inc/Raspberry Pi.h
+th\raspberry pi.o: ../Core/Inc/gpio.h
+th\raspberry pi.o: ../Core/Inc/main.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+th\raspberry pi.o: ../Core/Inc/stm32f4xx_hal_conf.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+th\raspberry pi.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+th\raspberry pi.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+th\raspberry pi.o: ../Drivers/CMSIS/Include/core_cm4.h
+th\raspberry pi.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+th\raspberry pi.o: ../Drivers/CMSIS/Include/cmsis_version.h
+th\raspberry pi.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+th\raspberry pi.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+th\raspberry pi.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+th\raspberry pi.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+th\raspberry pi.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c_ex.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+th\raspberry pi.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
